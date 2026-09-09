@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0d1117;
+  --vscode-bg: #1e1e1e;
+  --vscode-sidebar: #181818;
+  --vscode-activity: #141414;
+  --vscode-editor: #1f1f1f;
+  --vscode-tab-active: #1f1f1f;
+  --vscode-tab-inactive: #141414;
+  --vscode-statusbar: #007acc;
+  --foreground: #cccccc;
+}
+
+body {
+  color: var(--foreground);
+  background: radial-gradient(circle at 50% 10%, #171f30 0%, #080c14 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', system-ui, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Code font */
+.font-code {
+  font-family: 'SF Mono', Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Custom VS Code Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #181818;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4f4f4f;
+}
+
+/* Glowing citation highlight */
+@keyframes citationPulse {
+  0%, 100% { background-color: rgba(6, 182, 212, 0.15); border-left-color: #06b6d4; }
+  50% { background-color: rgba(6, 182, 212, 0.28); border-left-color: #38bdf8; }
+}
+
+.citation-highlight {
+  animation: citationPulse 2.5s infinite ease-in-out;
+  border-left: 3px solid #06b6d4;
+}
